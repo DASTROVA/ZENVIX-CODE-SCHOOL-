@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d18">
+  <meta name="description" content="ZENVIX CODE SCHOOL — dasturlashni noldan o‘rganing.">
+  <title>ZENVIX CODE SCHOOL</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%237c5cff'/%3E%3Cstop offset='1' stop-color='%2300d4ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='%230d1425'/%3E%3Cpath d='M14 18h36L25 46h25' fill='none' stroke='url(%23g)' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <!-- Firebase SDK: ishlatish uchun internet kerak. Firebase sozlamalari script.js ichida. -->
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" data-page="home" aria-label="Zenvix bosh sahifa">
+      <span class="brand-mark">Z</span><span class="brand-copy">ZENVIX <b>CODE SCHOOL</b></span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <button class="nav-link active" data-page="home">Bosh sahifa</button>
+      <button class="nav-link" data-page="courses">Kurslar</button>
+      <button class="nav-link" data-page="playground">Code Lab</button>
+      <button class="nav-link" data-page="games">Mashqlar</button>
+      <button class="nav-link" data-page="dashboard">Kabinet</button>
+    </nav>
+    <div class="top-actions">
+      <button class="icon-btn" id="themeToggle" title="Mavzuni almashtirish" aria-label="Mavzuni almashtirish">☼</button>
+      <button class="btn btn-small btn-outline" id="authOpen">Kirish</button>
+      <button class="mobile-menu" id="mobileMenu" aria-label="Menyuni ochish">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page active" id="page-home">
+      <div class="hero wrap">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="pulse"></span> KELAJAKNI KOD BILAN YARAT</div>
+          <h1>G‘oyalaringni<br><span class="gradient-text">kodga aylantir.</span></h1>
+          <p class="hero-lead">Dasturlashni noldan o‘rgan, amaliy loyihalar yarat va o‘z mahoratingni har kuni rivojlantir.</p>
+          <div class="hero-buttons">
+            <button class="btn btn-primary" data-go="courses">O‘qishni boshlash <span>↗</span></button>
+            <button class="btn btn-ghost" data-go="playground"><span class="play">▶</span> Code Lab’ni sinash</button>
+          </div>
+          <div class="hero-proof"><div class="avatar-stack"><i>👨‍💻</i><i>👩‍💻</i><i>🧑‍🚀</i></div><span><b>Har kuni o‘rgan</b><small>Bir qadam — katta natija</small></span></div>
+        </div>
+        <div class="hero-art">
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+          <div class="code-window">
+            <div class="window-head"><div class="window-dots"><i></i><i></i><i></i></div><span>your-future.js</span><span class="live-tag">● LIVE</span></div>
+            <div class="code-lines">
+              <p><em>01</em> <span class="purple">const</span> <span class="cyan">future</span> = {</p>
+              <p><em>02</em> &nbsp; skills: <span class="green">"coding"</span>,</p>
+              <p><em>03</em> &nbsp; mindset: <span class="green">"creative"</span>,</p>
+              <p><em>04</em> &nbsp; limits: <span class="orange">null</span></p>
+              <p><em>05</em> };</p>
+              <p class="code-gap"><em>06</em> </p>
+              <p><em>07</em> <span class="purple">while</span> (learning) {</p>
+              <p><em>08</em> &nbsp; <span class="cyan">build</span>(<span class="green">"something great"</span>);</p>
+              <p><em>09</em> }</p>
+            </div>
+            <div class="window-foot"><span>✓ Ready to build</span><span>JavaScript</span></div>
+          </div>
+          <div class="float-chip chip-top">✦ <b>Learn</b> by doing</div>
+          <div class="float-chip chip-bottom"><span class="chip-icon">⌘</span><span><b>Code. Create. Grow.</b><small>Har kuni yangi imkoniyat</small></span></div>
+        </div>
+      </div>
+      <div class="stats-strip wrap">
+        <div><strong>08<span>+</span></strong><small>O‘quv kurslari</small></div><div><strong>30<span>+</span></strong><small>Amaliy darslar</small></div><div><strong>100<span>%</span></strong><small>Amaliy yondashuv</small></div><div><strong>∞</strong><small>Yangi imkoniyatlar</small></div>
+      </div>
+      <section class="section wrap">
+        <div class="section-heading"><div><div class="eyebrow">O‘RGANISH YO‘NALISHLARI</div><h2>O‘zingga mos yo‘lni tanla</h2></div><button class="text-link" data-go="courses">Barcha kurslar <span>→</span></button></div>
+        <div class="course-grid" id="featuredCourses"></div>
+      </section>
+      <section class="bottom-cta wrap"><div><div class="eyebrow">BUGUN BOSHLASH UCHUN ENG YAXSHI KUN</div><h2>Kelajakdagi dasturchi<br>bugun boshlaydi.</h2><p>Ro‘yxatdan o‘t va o‘z o‘sish yo‘lingni kuzatib bor.</p></div><button class="btn btn-primary" id="ctaAuth">Bepul boshlash ↗</button><div class="cta-glow"></div></section>
+    </section>
+
+    <section class="page wrap" id="page-courses">
+      <div class="page-heading"><div><div class="eyebrow">BILIMINGNI OSHIR</div><h1>Barcha <span class="gradient-text">kurslar</span></h1><p>O‘zingga mos yo‘nalishni tanla va bosqichma-bosqich o‘rgan.</p></div><div class="course-count"><b id="courseCount">8</b><span>ta kurs mavjud</span></div></div>
+      <div class="catalog-tools"><label class="search-box">⌕ <input id="courseSearch" type="search" placeholder="Kurs nomini qidirish..."></label><div class="filter-pills" id="courseFilters"><button class="filter active" data-filter="all">Barchasi</button><button class="filter" data-filter="frontend">Frontend</button><button class="filter" data-filter="programming">Dasturlash</button><button class="filter" data-filter="design">Dizayn</button></div></div>
+      <div class="course-grid catalog-grid" id="allCourses"></div>
+    </section>
+
+    <section class="page wrap" id="page-playground">
+      <div class="page-heading"><div><div class="eyebrow">AMALIYOT MAYDONI</div><h1>ZENVIX <span class="gradient-text">Code Lab</span></h1><p>Brauzerning o‘zida kod yoz va natijani ko‘r. Hech narsa o‘rnatish shart emas.</p></div><span class="lab-badge">● BROWSER LAB</span></div>
+      <div class="lab-layout">
+        <div class="editor-panel">
+          <div class="editor-top"><div class="editor-tabs"><button class="editor-tab active">index.html</button><button class="editor-tab">style.css</button></div><button class="btn btn-small btn-primary" id="runCode">▶ Ishga tushirish</button></div>
+          <div class="editor-label">HTML KODI</div><textarea id="codeEditor" spellcheck="false" aria-label="HTML kod muharriri"><h1>Salom, Zenvix!</h1>
+<p>Men birinchi sahifamni yaratdim 🚀</p>
+<button onclick="document.querySelector('p').textContent='Ajoyib! Kod ishladi 🎉'">Meni bos!</button></textarea>
+          <div class="editor-bottom"><span>● HTML playground</span><button class="text-link" id="resetCode">Kodni tiklash ↺</button></div>
+        </div>
+        <div class="preview-panel"><div class="preview-head"><span><i></i> NATIJA</span><button id="refreshPreview">↻ Yangilash</button></div><iframe id="codePreview" title="Kod natijasi" sandbox="allow-scripts"></iframe><div class="preview-foot">Natija xavfsiz ajratilgan oynada ko‘rsatiladi.</div></div>
+      </div>
+      <div class="lab-tip"><span>💡</span><p><b>Maslahat:</b> HTML — sahifa tuzilishi, CSS — ko‘rinishi, JavaScript — harakati uchun ishlatiladi. Kichik tajribalardan boshlang!</p></div>
+    </section>
+
+    <section class="page wrap" id="page-games">
+      <div class="page-heading"><div><div class="eyebrow">BILIMNI MUSTAHKAMLA</div><h1>Interaktiv <span class="gradient-text">mashqlar</span></h1><p>Qisqa topshiriqlar bilan bilimlaringni tekshir.</p></div></div>
+      <div class="games-grid">
+        <article class="game-card"><div class="game-icon purple-bg">🧠</div><span class="game-level">BOSHLANG‘ICH</span><h3>HTML bilimdon</h3><p>HTML teglari bo‘yicha 5 ta savolga javob ber.</p><div class="game-meta"><span>5 savol</span><span>⏱ 3 daqiqa</span></div><button class="btn btn-primary btn-full" data-quiz="html">Mashqni boshlash →</button></article>
+        <article class="game-card"><div class="game-icon blue-bg">🎨</div><span class="game-level">BOSHLANG‘ICH</span><h3>CSS bilimdon</h3><p>Ranglar, o‘lchamlar va bezaklarni bilishingni sinab ko‘r.</p><div class="game-meta"><span>5 savol</span><span>⏱ 3 daqiqa</span></div><button class="btn btn-primary btn-full" data-quiz="css">Mashqni boshlash →</button></article>
+        <article class="game-card"><div class="game-icon green-bg">⚡</div><span class="game-level">O‘RTA</span><h3>JavaScript mantiqi</h3><p>O‘zgaruvchilar va funksiyalar haqida savollar.</p><div class="game-meta"><span>5 savol</span><span>⏱ 4 daqiqa</span></div><button class="btn btn-primary btn-full" data-quiz="js">Mashqni boshlash →</button></article>
+      </div>
+      <div class="quiz-area hidden" id="quizArea"></div>
+    </section>
+
+    <section class="page wrap" id="page-dashboard">
+      <div class="page-heading"><div><div class="eyebrow">SHAXSIY MAYDONING</div><h1>O‘quvchi <span class="gradient-text">kabineti</span></h1><p>O‘sishingni kuzat va keyingi maqsadingga intil.</p></div><div class="user-pill" id="userPill">👤 Mehmon</div></div>
+      <div class="dashboard-grid">
+        <div class="dash-card welcome-card"><span class="dash-label">XUSH KELIBSIZ</span><h2 id="welcomeName">Salom, o‘quvchi! 👋</h2><p>Bugun yangi bilim olish uchun ajoyib kun.</p><button class="btn btn-primary btn-small" data-go="courses">Darslarni ko‘rish →</button></div>
+        <div class="dash-card metric-card"><span class="metric-icon">⚡</span><small>JAMI BALL</small><strong id="totalPoints">0</strong><span class="metric-note">Mashqlar va darslardan</span></div>
+        <div class="dash-card metric-card"><span class="metric-icon">📚</span><small>TUGATILGAN DARSLAR</small><strong id="completedLessons">0</strong><span class="metric-note">O‘rganishda davom et!</span></div>
+        <div class="dash-card metric-card"><span class="metric-icon">🏆</span><small>YUTUQLAR</small><strong id="achievementCount">0</strong><span class="metric-note">Har bir qadam muhim</span></div>
+      </div>
+      <div class="dashboard-lower"><div class="dash-card progress-card"><div class="card-title-row"><div><h3>O‘rganish jarayoni</h3><p>Kurslar bo‘yicha bajarilgan darslar</p></div><span class="progress-percent" id="overallPercent">0%</span></div><div class="progress-track"><i id="overallProgress"></i></div><div id="courseProgressList" class="progress-list"></div></div><div class="dash-card achievements-card"><h3>Yutuqlar</h3><p>O‘z mahoratingni oshirib bor.</p><div class="achievement-list" id="achievementList"></div></div></div>
+      <div class="dash-card saved-card"><div class="card-title-row"><div><h3>Saqlangan kurslar</h3><p>Keyinroq davom ettirish uchun belgilangan kurslar</p></div></div><div id="savedCourses" class="saved-list"><span class="muted">Hozircha saqlangan kurs yo‘q.</span></div></div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#" data-page="home"><span class="brand-mark">Z</span><span class="brand-copy">ZENVIX <b>CODE SCHOOL</b></span></a><span>© <span id="year"></span> ZENVIX CODE SCHOOL. Bilim — eng kuchli imkoniyat.</span><div><button data-go="courses">Kurslar</button><button data-go="playground">Code Lab</button></div></div></footer>
+
+  <div class="modal-backdrop hidden" id="authModal"><div class="modal auth-modal"><button class="modal-close" data-close="authModal">×</button><div class="modal-brand"><span class="brand-mark">Z</span><div><b>ZENVIX</b><small>CODE SCHOOL</small></div></div><h2 id="authTitle">Hisobingizga kiring</h2><p id="authSubtitle">O‘rganish safaringizni davom ettiring.</p><form id="authForm"><label id="nameField" class="form-field hidden">Ismingiz<input id="authName" type="text" placeholder="Ismingiz"></label><label class="form-field">Email<input id="authEmail" type="email" required placeholder="name@example.com"></label><label class="form-field">Parol<input id="authPassword" type="password" required minlength="6" placeholder="Kamida 6 belgi"></label><div class="form-error" id="authError"></div><button class="btn btn-primary btn-full" id="authSubmit" type="submit">Kirish</button></form><button class="google-btn" id="googleSignIn">G <span>Google orqali davom etish</span></button><button class="guest-btn" id="guestSignIn">Mehmon sifatida davom etish</button><div class="auth-switch"><span id="switchText">Hisobingiz yo‘qmi?</span> <button id="authSwitch">Ro‘yxatdan o‘tish</button></div></div></div>
+
+  <div class="modal-backdrop hidden" id="lessonModal"><div class="modal lesson-modal"><button class="modal-close" data-close="lessonModal">×</button><div id="lessonContent"></div></div></div>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
